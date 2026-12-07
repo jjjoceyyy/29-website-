@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>I love Roblox</title>
+
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+            background-color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        h1 {
+            margin: 30px;
+        }
+
+        .smirk {
+            width: 200px;
+            margin-left: 30px;
+        }
+
+        .horizontal-mover {
+            position: fixed;
+            top: 100px;
+            left: 0;
+            width: 120px;
+            z-index: 1000;
+            pointer-events: none;
+            animation: moveStraight 7s linear infinite;
+        }
+
+        @keyframes moveStraight {
+            0% {
+                transform: translateX(-100%);
+            }
+
+            100% {
+                transform: translateX(100vw);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>I love Roblox</h1>
+
+    <img src="./smirk.png" alt="Heh" class="smirk">
+
+    <img src="./burger.png"
+         alt="Moving burger"
+         class="horizontal-mover">
+
+</body>
+</html>
+
