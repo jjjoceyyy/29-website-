@@ -9,16 +9,16 @@ I love Roblox
 	.horizontal-mover {
 		position: fixed;
 		top: 100px;
-		left = 0;
+		left:  0;
 		width: 120px;
 		z-index: 1000;
 		pointer-events: none;
-	animation: moveStaright 7s linear infinite;
+	animation: moveStraight 7s linear infinite;
 	}
 	@keyframes moveStraight {
-		0% { transform: translateX(-100); }
+		0% { transform: translateX(-100%); }
 		100% { transform: translateX(100vw); }
 	}
 </style>
 
-<img src="./burger.png" alt="Moving image" class="horizontal-mover"
+<img src="./burger.png" alt="Moving image" class="horizontal-mover" />
